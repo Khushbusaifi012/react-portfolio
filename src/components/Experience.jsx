@@ -17,6 +17,7 @@ const Experience = () => {
         'Worked directly on client requirements and converted them into website features, updates and custom solutions.',
         'Managed live websites and regularly updated project files and content using FileZilla and server environments.',
         'Built and delivered custom dashboards for the company, and worked on their development, updates, and backend functionality using PHP, Laravel, and MySQL.',
+        'Working on email templates, connecting them with the backend, setting up email aliases, and checking whether the complete email flow is working properly.'
       ],
     },
     {
