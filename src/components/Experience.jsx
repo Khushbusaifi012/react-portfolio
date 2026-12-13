@@ -12,12 +12,16 @@ const Experience = () => {
       logo: '/images/Kliff.png',
       logoClass: 'bg-white',
       highlights: [
-        'Worked on both frontend and backend development for client websites using MERN Stack, PHP, Laravel and MySQL.',
-        'Built responsive web pages, developed backend functionality, integrated APIs and worked with database-driven features.',
-        'Worked directly on client requirements and converted them into website features, updates and custom solutions.',
-        'Managed live websites and regularly updated project files and content using FileZilla and server environments.',
-        'Built and delivered custom dashboards for the company, and worked on their development, updates, and backend functionality using PHP, Laravel, and MySQL.',
-        'Working on email templates, connecting them with the backend, setting up email aliases, and checking whether the complete email flow is working properly.'
+        'Worked on both frontend and backend development for client websites using MERN Stack, PHP, Laravel, and MySQL.',
+        'Developed responsive web pages and worked on backend functionality, API integration, and database-related tasks.',
+        'Worked on backend development on a daily basis, creating APIs using PHP and Laravel and connecting them with MySQL databases.',
+        'Integrated APIs with frontend applications and handled data communication between different parts of the application.',
+        'Worked on client requirements and converted them into website features, updates, and custom functionality.',
+        'Managed live websites and regularly updated project files, code, and content using FileZilla and server environments.',
+        'Worked on email templates and connected them with backend functionality to send automated emails based on different activities.',
+        'Regularly worked on email and WhatsApp message templates to maintain consistent communication across both platforms.',
+        'Integrated WhatsApp Business API with backend functionality so that the same notifications and updates sent through email could also be delivered to users on WhatsApp.',
+        'Set up email aliases and worked on email configuration, testing, and troubleshooting to make sure everything was working properly.',
       ],
     },
     {

@@ -337,7 +337,7 @@ const Hero = () => {
             {/* Download Resume */}
 
             <motion.a
-              href="https://drive.google.com/file/d/1BoGTaxdrZVKr0ac3LMskujRYlTAjlvGN/view?usp=sharing"
+              href="https://drive.google.com/file/d/1-qqW6wUqideYjXtd5Hw93Wb7xx37mQbx/view?usp=sharing"
               target="_blank"
               rel="noopener noreferrer"
               whileHover={{
